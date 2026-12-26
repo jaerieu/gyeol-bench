@@ -4,6 +4,8 @@
 
 `Gyeol-Bench` serves as our **First External Measurement Wedge** (`Apache-2.0`, `0` private core lines): a standalone evaluation benchmark strictly decoupled from any proprietary engine or private language research, plugging directly into the **UK AISI Inspect AI** external evaluation registry (`2026-05-08` decentralized format).
 
+> **Canonical Zenodo Archive (Single DOI):** Consolidated archival snapshots of `gyeol-bench` (`main` @ `0b265935`) and `Gyeol_Public` are archived under a single Zenodo Concept DOI: [`10.5281/zenodo.25645289`](https://doi.org/10.5281/zenodo.25645289) (v1.0.0: [`10.5281/zenodo.25645290`](https://doi.org/10.5281/zenodo.25645290)) via [`jaerieu/Gyeol_Public`](https://github.com/jaerieu/Gyeol_Public/releases/tag/v1.0.0). Releases are not duplicated on this repository.
+
 ## 1. Orthogonal Safety Evaluation Gap
 
 ### Safety Motivation: Silent Quantitative Premise Contamination in Stateful Actors
